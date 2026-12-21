@@ -1,0 +1,7 @@
+model,RMSE,MAE,MAPE,R2
+Naive (yesterday),24.0899,18.8997,13.529,0.2205
+Seasonal naive (last week),32.1308,26.0046,18.8809,-0.3867
+Prophet only,28.4897,21.8988,15.5347,-0.0902
+Prophet + Ridge AR,22.8523,18.0065,12.1939,0.2986
+Prophet + LSTM,19.8672,15.411,11.0391,0.4698
+Prophet + Attention-LSTM,21.3042,16.4853,11.8848,0.3904
