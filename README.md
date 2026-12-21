@@ -13,6 +13,23 @@
 
 </div>
 
+---
+
+## 📋 Course Information
+| Field | Details |
+|-------|---------|
+| **Course** | CSE465 |
+| **Section** | 02 |
+| **Instructor** | PDr. Mohammad Ashrafuzzaman Khan [AzK] |
+
+## 👥 Group Members
+| Name | Student ID |
+|------|-----------|
+| Md. Sahinul Islam Rizve | 2232504042 |
+| Hasnain Ferdousi Roja | 2231355642 |
+
+---
+
 ## Contents
 [Overview](#overview) · [Key results](#key-results) · [Dataset](#dataset) · [Method](#method) · [Installation](#installation) · [Usage](#usage) · [Project structure](#project-structure) · [Limitations](#limitations)
 
